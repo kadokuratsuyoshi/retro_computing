@@ -7,7 +7,7 @@
 \
 １．cc euler.c でコンパイル
 \
-２．euler > out0 で数字計算実行
+２．euler > out0 で数値計算実行
 \
 ３．gnuplot euler.gpi で計算結果をグラフ表示
 \
