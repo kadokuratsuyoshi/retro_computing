@@ -13,16 +13,9 @@
 \
 rom-l.bin(ODD)、rom-u.bin(EVEN) のつくりかた
 \
-１．make rom を実行する。
+１．make を実行する。
 \
 ２．出来上がり。
-\
-\
-・makeコマンドが必要な場合
-\
-　winget install GnuWin32.Make を実行
-\
-　C:\Program Files (x86)\GnuWin32\bin を環境変数のPath に追加
 \
 ![68k_nano, EhBASIC](https://github.com/kadokuratsuyoshi/retro_computing/blob/main/68k_nano/68k_nano.png)
 \
@@ -34,4 +27,5 @@ rom-l.bin(ODD)、rom-u.bin(EVEN) のつくりかた
 \
 　PRINT EXP(1) が 2.7182718... にならない(オリジナル版から存在)
 \
-　LIST コマンドが暴走する。(しばらくの期間 Ctrl+C でストップする)
+　LIST コマンドが暴走する。(修正後、実機での確認が必要)
+\

@@ -2174,7 +2174,9 @@ fmt_cardinfo:   dc.b    "\nPARTITION SIZE:                 ",FMT_U32," SECTORS\n
 * output character to the console from register d0
 
 VEC_OUT
+	MOVE.l	a1,-(sp)		* preserve the caller's A1 value
 	sys OutChar
+	MOVEA.l	(sp)+,a1
 	rts
 
 	;jmp SYS_OutChar
@@ -8160,7 +8162,9 @@ VEC_CC
 	TST.b		ccflag		* check [CTRL-C] check flag
 	BNE.s		RTS_022		* exit if inhibited
 
+	MOVE.l	a1,-(sp)		* preserve the caller's A1 value
 	JSR		V_INPT		* scan input device
+	MOVEA.l	(sp)+,a1		* restore it without changing the input flags
 	BCC.s		LAB_FBA0		* exit if buffer empty
 
 	MOVE.b	d0,ccbyte		* save received byte

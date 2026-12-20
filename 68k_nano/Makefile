@@ -6,7 +6,8 @@ FTDI_DEV ?= $(firstword $(wildcard /dev/cu.usbserial-*))
 # Clock frequency in Hz
 F_CPU = 12000000
 # Serial baud rate
-BAUD  = 57600
+# BAUD  = 57600
+BAUD  = 9600
 
 # make         - build test program
 # make load    - load test program binary using serial loader
@@ -74,7 +75,8 @@ $(ROM_DASM): $(ROM_SREC)
 	$(DAS) $<.bin > $(ROM_DASM)
 
 clean:
-	rm -f *.bin *.srec *.lst
+#	rm -f *.bin *.srec *.lst
+	del *.bin *.srec *.lst
 
 burnrom: rom
 	@echo "Insert lower (odd) ROM and press Return:"
