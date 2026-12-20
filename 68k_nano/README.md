@@ -19,9 +19,10 @@ rom-l.bin(ODD)、rom-u.bin(EVEN) のつくりかた
 \
 \
 ・makeコマンドが必要な場合
-winget install GnuWin32.Make を実行
 \
-C:\Program Files (x86)\GnuWin32\bin を環境変数のPath に追加
+　winget install GnuWin32.Make を実行
+\
+　C:\Program Files (x86)\GnuWin32\bin を環境変数のPath に追加
 \
 ![68k_nano, EhBASIC](https://github.com/kadokuratsuyoshi/retro_computing/blob/main/68k_nano/68k_nano.png)
 \
