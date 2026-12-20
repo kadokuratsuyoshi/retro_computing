@@ -25,9 +25,9 @@ rom-l.bin(ODD)、rom-u.bin(EVEN) のつくりかた
 \
 ### 確認できているバグ
 \
-　#### PRINT EXP(1) が 2.7182718... にならない(オリジナル版から存在)
+　・PRINT EXP(1) が 2.7182718... にならない(オリジナル版から存在)
 \
-　#### LIST コマンドが暴走する。(修正後、実機での確認が必要) ⇒ 2026/12/21 修正済み(GitHub Copilot Free, chat.jsonにエクスポート)
+　・LIST コマンドが暴走する。(修正後、実機での確認が必要) ⇒ バグ修正済み(GitHub Copilot Free, chat.jsonにエクスポート)
 \
 ![68k_nano, EhBASIC](https://github.com/kadokuratsuyoshi/retro_computing/blob/main/68k_nano/copilot_bugfixed1.jpg)
 \
