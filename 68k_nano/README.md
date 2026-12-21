@@ -13,9 +13,17 @@
 \
 rom-l.bin(ODD)、rom-u.bin(EVEN) のつくりかた
 \
-１．make を実行する。
+１．make rom を実行する。
 \
 ２．出来上がり。
+\
+\
+(Windows 11 で make コマンドが無い場合)
+\
+winget install GnuWin32.Make
+\
+※インストール後、環境変数 Path に C:\Program Files (x86)\GnuWin32\bin を追加し、ターミナルを再起動すると使えるようになります
+\
 \
 ![68k_nano, EhBASIC](https://github.com/kadokuratsuyoshi/retro_computing/blob/main/68k_nano/68k_nano.png)
 \
