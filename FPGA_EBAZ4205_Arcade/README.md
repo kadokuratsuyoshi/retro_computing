@@ -19,7 +19,7 @@ https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-too
 \
 ３．TFカードにコピー (** == 00～31)
 \
-    \game_**\l_chika.bit
+　　\game_**\l_chika.bit
 \
 \
 ４．TFカードをEBAZ4205にセットして、RESETボタンを押してリスタート
