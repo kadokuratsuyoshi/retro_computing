@@ -56,7 +56,7 @@ https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-too
 \
 　ポップアップ画面が出て、「Generate Bitstream」 を選択 「OK」 して実行
 \
-　*.runs > impl_1 > *.bit ファイルが生成される
+　\*.runs > impl_1 > *.bit ファイルが生成される
 \
 　TFカードの任意のgame_**フォルダに配置する　
 \
